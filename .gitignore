@@ -1,0 +1,12 @@
+# Segredos e variáveis
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Scripts de migração/teste que não devem ser publicados
+migrar_silenthelp.php
+teste_tidb.php
+listar_tidb.php
